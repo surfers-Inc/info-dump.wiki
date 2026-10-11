@@ -31,7 +31,7 @@ aws ec2 describe-instances --filters "Name=instance-state-name, Values=running" 
 * connect to the ec2 by running this on windows or linux terminal (replace placeholder with your instance id):
 
 ```
-aws ssm start-session --target "i-holloworldhello"
+aws ssm start-session --target "i-helloworldhello"
 ```
 
 and thats it
