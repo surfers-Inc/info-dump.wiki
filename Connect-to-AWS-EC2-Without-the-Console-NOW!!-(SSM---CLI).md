@@ -7,7 +7,7 @@ the deep-dive guide to using SSM can be found [here](https://docs.aws.amazon.com
 
 1. [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html#getting-started-install-instructions)
 2. [ssm plugin for aws cli](https://s3.amazonaws.com/session-manager-downloads/plugin/latest/windows/SessionManagerPluginSetup.exe)
-3. your credentials - in your lab, click `AWS details` then click `show`. a subtle noe is placed alongside the credentials to guide you on how to use them 
+3. your credentials - in your lab, click `AWS details` then click `show`. a subtle note is placed alongside the credentials to guide you on how to use them 
 
 ### lets go
 * first, download the aws cli, then download the ssm plugin
