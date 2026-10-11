@@ -17,13 +17,13 @@ the deep-dive guide to using SSM can be found [here](https://docs.aws.amazon.com
 windows cmd:
 
 ```batch
-aws ec2 describe-instance --filters "Name=instance-state-name, Value=running" | find /i "instanceid"
+aws ec2 describe-instances --filters "Name=instance-state-name, Value=running" | find /i "instanceid"
 ```
 
 linux:
 
 ```bash
-aws ec2 describe-instance --filters "Name=instance-state-name, Value=running" | grep "instanceid"
+aws ec2 describe-instances --filters "Name=instance-state-name, Value=running" | grep "instanceid"
 ```
 
 * take note of the valueof `InstanceId`. it should look like `i-06f4z66c83z639cb0`
